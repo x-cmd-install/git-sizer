@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 4 | 0 | 1 | 0 | 11 |
-| last60d | 2026-09-29 | 1 | 6 | 0 | 1 | 0 | 15 |
-| 90d | 2026-08-30 | 1 | 7 | 0 | 1 | 1 | 16 |
-| last180d | 2026-06-01 | 1 | 7 | 1 | 1 | 1 | 16 |
-| 360d | 2025-12-03 | 1 | 8 | 1 | 1 | 3 | 19 |
-| last720d | 2024-12-08 | 1 | 11 | 4 | 3 | 6 | 34 |
+| 30d | 2026-10-30 | 1 | 4 | 0 | 1 | 0 | 0 |
+| last60d | 2026-09-30 | 1 | 6 | 0 | 1 | 0 | 0 |
+| 90d | 2026-08-31 | 1 | 7 | 0 | 1 | 1 | 0 |
+| last180d | 2026-06-02 | 1 | 7 | 1 | 1 | 1 | 0 |
+| 360d | 2025-12-04 | 1 | 8 | 1 | 1 | 3 | 0 |
+| last720d | 2024-12-09 | 1 | 11 | 4 | 3 | 6 | 34 |
 
 ## Release assets
 
@@ -75,23 +75,6 @@ Lowest-scoring checks:
 | [git-sizer-1.6.0-windows-386.zip](https://github.com/github/git-sizer/releases/download/v1.6.0/git-sizer-1.6.0-windows-386.zip) | 3.2 MiB | `native/win/x64` |
 | [git-sizer-1.6.0-windows-amd64.zip](https://github.com/github/git-sizer/releases/download/v1.6.0/git-sizer-1.6.0-windows-amd64.zip) | 3.3 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **57** distros on [repology.org](https://repology.org/project/git-sizer). **9** are ✅ on the latest upstream release, **46** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.5.0` | ⚠️ outdated |
-| Debian 14 | `1.5.0` | ⚠️ outdated |
-| Debian 13 | `1.5.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.5.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.5.0` | ⚠️ outdated |
-| Arch | `1.6.0` | ✅ latest |
-| Homebrew | `1.6.0` | ✅ latest |
-| Nix unstable | `1.6.0` | ✅ latest |
-| Void | `1.5.0` | ⚠️ outdated |
-| Alpine edge | `1.6.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for git-sizer lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `git-sizer` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -101,4 +84,4 @@ Install metadata for git-sizer lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:49:18Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:17:27Z._
