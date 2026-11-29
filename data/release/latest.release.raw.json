@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3439106,
       "digest": "sha256:392d01906c0e787c2bdc9e6e8b172a7e2004cb36c0ae592f15f00fc81bc88862",
-      "download_count": 335,
+      "download_count": 355,
       "created_at": "2026-11-13T12:50:31Z",
       "updated_at": "2026-11-13T12:50:31Z",
       "browser_download_url": "https://github.com/github/git-sizer/releases/download/v1.6.0/git-sizer-1.6.0-linux-amd64.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3364972,
       "digest": "sha256:b6f487496e2a955c24f3798f60fdc2fee9c1f3c60e50df1328b1769c5be3c023",
-      "download_count": 102,
+      "download_count": 109,
       "created_at": "2026-11-13T12:50:31Z",
       "updated_at": "2026-11-13T12:50:32Z",
       "browser_download_url": "https://github.com/github/git-sizer/releases/download/v1.6.0/git-sizer-1.6.0-windows-386.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 3458327,
       "digest": "sha256:f730701270ef9a16cc9f3bd27074f80e517d10e88f50493f643abad8415352c0",
-      "download_count": 756,
+      "download_count": 794,
       "created_at": "2026-11-13T12:50:32Z",
       "updated_at": "2026-11-13T12:50:32Z",
       "browser_download_url": "https://github.com/github/git-sizer/releases/download/v1.6.0/git-sizer-1.6.0-windows-amd64.zip"
