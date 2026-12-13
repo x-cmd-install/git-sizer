@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,118 · **Forks**: 205 · **Open issues**: 63 · **Contributors**: 238
+- **Stars**: 4,118 · **Forks**: 204 · **Open issues**: 63 · **Contributors**: 238
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 3 | 0 | 1 | 0 | 5 |
-| last60d | 2026-10-13 | 1 | 4 | 0 | 1 | 0 | 11 |
-| 90d | 2026-09-13 | 1 | 6 | 0 | 1 | 0 | 15 |
-| last180d | 2026-06-15 | 1 | 7 | 1 | 1 | 1 | 16 |
-| 360d | 2025-12-17 | 1 | 8 | 1 | 1 | 3 | 19 |
-| last720d | 2024-12-22 | 1 | 11 | 4 | 3 | 6 | 34 |
+| 30d | 2026-11-13 | 1 | 3 | 0 | 0 | 0 | 5 |
+| last60d | 2026-10-14 | 1 | 4 | 0 | 1 | 0 | 11 |
+| 90d | 2026-09-14 | 1 | 6 | 0 | 1 | 0 | 15 |
+| last180d | 2026-06-16 | 1 | 7 | 1 | 1 | 1 | 16 |
+| 360d | 2025-12-18 | 1 | 8 | 1 | 1 | 3 | 19 |
+| last720d | 2024-12-23 | 1 | 11 | 4 | 3 | 5 | 34 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for git-sizer lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:40:44Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:51:39Z._
