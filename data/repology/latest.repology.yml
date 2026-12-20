@@ -1,45 +1,3 @@
-- repo: deepin_25
-  subrepo: main
-  srcname: git-sizer
-  binnames:
-    - git-sizer
-  visiblename: git-sizer
-  version: 1.5.0
-  origversion: 1.5.0-3
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - onlyjob@debian.org
-  categories:
-    - misc
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: git-sizer
-  binnames:
-    - git-sizer
-  visiblename: git-sizer
-  version: 1.3.0
-  origversion: 1.3.0+dfsg-1
-  status: outdated
-  maintainers:
-    - pkg-go-maintainers@lists.alioth.debian.org
-    - onlyjob@debian.org
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: git-sizer
-  binnames:
-    - git-sizer
-  visiblename: git-sizer
-  version: 1.5.0
-  origversion: 1.5.0-3
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - onlyjob@debian.org
-  categories:
-    - misc
 - repo: alpine_3_18
   subrepo: community
   srcname: git-sizer
@@ -126,6 +84,19 @@
   version: 1.5.0
   origversion: 1.5.0-r41
   status: outdated
+  summary: Compute various size metrics for a Git repository
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: git-sizer
+  binname: git-sizer
+  visiblename: git-sizer
+  version: 1.6.0
+  origversion: 1.6.0-r0
+  status: newest
   summary: Compute various size metrics for a Git repository
   maintainers:
     - michal@polanski.me
@@ -218,6 +189,48 @@
     - misc
 - repo: debian_unstable
   subrepo: sid/main
+  srcname: git-sizer
+  binnames:
+    - git-sizer
+  visiblename: git-sizer
+  version: 1.5.0
+  origversion: 1.5.0-3
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - onlyjob@debian.org
+  categories:
+    - misc
+- repo: deepin_25
+  subrepo: main
+  srcname: git-sizer
+  binnames:
+    - git-sizer
+  visiblename: git-sizer
+  version: 1.5.0
+  origversion: 1.5.0-3
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - onlyjob@debian.org
+  categories:
+    - misc
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: git-sizer
+  binnames:
+    - git-sizer
+  visiblename: git-sizer
+  version: 1.3.0
+  origversion: 1.3.0+dfsg-1
+  status: outdated
+  maintainers:
+    - pkg-go-maintainers@lists.alioth.debian.org
+    - onlyjob@debian.org
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: git-sizer
   binnames:
     - git-sizer
@@ -456,7 +469,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: git-sizer
   binnames:
     - git-sizer
@@ -470,7 +483,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: git-sizer
   binnames:
     - git-sizer
@@ -601,20 +614,6 @@
   categories:
     - universe/misc
 - repo: ubuntu_24_04
-  subrepo: noble/universe
-  srcname: git-sizer
-  binnames:
-    - git-sizer
-  visiblename: git-sizer
-  version: 1.5.0
-  origversion: 1.5.0-3build1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - onlyjob@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_24_04
   subrepo: noble-updates/universe
   srcname: git-sizer
   binnames:
@@ -625,6 +624,20 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+    - onlyjob@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_24_04
+  subrepo: noble/universe
+  srcname: git-sizer
+  binnames:
+    - git-sizer
+  visiblename: git-sizer
+  version: 1.5.0
+  origversion: 1.5.0-3build1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
     - onlyjob@debian.org
   categories:
     - universe/misc
